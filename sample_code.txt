@@ -1,0 +1,8 @@
+import os, pickle
+password = "admin123"
+SECRET = "mysecretkey"
+cmd = input("Enter command: ")
+os.system(cmd)
+data = eval(user_input)
+url = "http://api.example.com/data"
+res = pickle.load(open("data.pkl", "rb"))
